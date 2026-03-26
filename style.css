@@ -1,0 +1,98 @@
+body {
+	background-color: rgb(78, 116, 134);
+	color: black;
+	font-family: "lora", serif;
+    font-size: 20px;
+    font-weight: 200;
+    letter-spacing: 1px 
+    
+}
+h1,h2,h3 {
+	font-family: "Merriweather", serif;
+  	color: rgb(78, 116, 134);
+	font-weight: bolder;
+	font-size: 40px;
+}
+   
+a {
+	text-decoration: none;
+	font-family: "Merriweather", sans-serif;
+	color: blue;
+	font-weight: bolder;
+}
+a:hover {
+	color: rgb(91, 177, 240);
+}
+
+#image {
+	width: 160px;
+	height: 160px;
+	border-radius: 50%;
+}
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+.card {
+	background-color: white;
+	padding: 40px;
+	box-shadow: 0px 10px 30px rgb(20, 29, 34, 0.6);
+	border-radius: 6px;
+	margin: 20px 0px;
+	text-align: center;
+}
+	
+@media (max-width: 500px) {
+	.container {
+		 width: 400px;
+
+	}
+}
+
+	
+@media (max-width: 760px) {
+	.container {
+		 width: 600px;
+
+	}
+}
+
+.btn-blue {
+	padding: 10px 15px;
+	border-radius : 20px;
+	background-color: #F37021;
+	color: white;
+}
+
+.btn-blue:hover {
+	background-color: #4E7486;
+	color: white;
+}
+
+.list-inline {
+	list-style: none;
+	padding-left: 0px;
+}
+
+.list-inline li {
+	display: inline;
+	padding: 10px;
+}
+
+.list-inline i {
+	font-size: 50px;
+	color: #F37021 ;
+}
+
+.list-inline i:hover {
+	color: #4E7486 ;
+}
+
+#introduction p {
+	margin-bottom: 40px;
+
+}
+
+
